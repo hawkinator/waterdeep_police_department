@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>New WDPD homepage</title>
+	<style>
+	body {
+		/* The image path goes here */
+		background-image: url('WDPDrecruitposter.png'); 
+		/* Prevents the image from repeating like a tile grid */
+		background-repeat: no-repeat;     
+		/* Scales the image to cover the entire viewport without stretching */
+		background-size: contain;
+		/* Centers the image horizontally and vertically */
+		background-position: center top;
+		/* Keeps the background fixed in place when scrolling */
+		background-attachment: fixed;
+		/* Fallback background color if the image fails to load */
+		background-color: skyblue;
+		/* Removes browser default margins */
+		margin: 0;
+		text-align: center;
+    }
+	div {
+		max-width: 900px;
+		margin: auto;
+	}
+	h1 {
+		color: white;
+		text-align: center;
+	}
+	h2 {
+		color: white;
+	}
+	h3 {
+		color: white;
+	}
+	p {
+		color: white;
+		text-align: left;
+		font-size: large;
+	}
+	.textWrap {
+		background-color: #708090d0;
+		padding: 5px 16px;
+	}
+	.smallFont {
+		font-size: small;
+	}
+	.button-link {
+		display: inline-block;
+		padding: 15px 20px;
+		background-color: #708090d0;
+		color: white;
+		text-decoration: none; /* Removes the underline */
+		border-radius: 5px;
+		text-align: center;
+	}
+
+	.button-link:hover {
+		background-color: #0056b3; /* Darkens on hover */
+	}
+	.times-herald {
+		display: inline-block;
+		padding: 15px 20px;
+		background-color: #E2D8B7d0;
+		color: white;
+		text-decoration: none; /* Removes the underline */
+		border-radius: 5px;
+		text-align: center;
+	}
+
+	.times-herald:hover {
+		background-color: #AF6F00; /* Darkens on hover */
+	}
+	</style>
+  </head>
+  <body>
+    <div>
+        <h1><span class="textWrap">Waterdeep Police Department Incident Report</span></h1>
+		    <h2><span class="textWrap" id="date"></span></h2>  
+		<a href="index.html" class="button-link">Go Back</a>
+      <h3><span class="textWrap">Assassination Attempt (Episode 5)</span></h3>
+		<p class="textWrap">&emsp;&emsp;7 Uktar 1576  <span class="smallFont">November 7 2026</span>
+		<br><br>&emsp;&emsp;Officers Vincent Valerie, Vane Valturian, Velaria Valturian, Aria Sekhmet, Pepper MacLeod, Katerina Hammergold, Tinkering, Lucian Greystone, and Mara Greystone were escorting the Lady Faelynzyrr Miskryynzell from Menzoberranzan during her diplomatic visit to Waterdeep. During a parade on Elbarth St. the lady’s procession was ambushed by a force of 14 gang members (later identified as members of Clan Battle-Fist) near the intersection of Elbarth St. and 15th St. Five gang members approached from the north, four from the south, and five more from the south on the neighboring 14th St.. Gang members on 15th St. moved to block the street, and all gang members began approaching the lady’s car with weapons at the ready.
+    <br><br>&emsp;&emsp;Officers engaged the approaching gang members in combat, while Officer Mara Greystone warned the crowd of onlookers to flee the scene for their own safety. Lady Miskryynzell’s own bodyguards moved to shield her while also making attacks on the approaching enemies. Midway through the engagement, two hitmen (later identified as members of the Silk-Route Syndicate) approached from the north side of 14th St. During this engagement a bat familiar summoned by Officer Vane Valturian struck and injured the K9 unit assigned to Officer Katerina Hammergold. This incident is under investigation by the Department of Internal Affairs.
+    <br><br>&emsp;&emsp;One gang member suspect was killed in the investigation, 13 gang members and 1 syndicate member required medical attention, and 1 syndicate member surrendered. Surviving members were charged with Assault and Attempted Murder.
+    <br><br>&emsp;&emsp;Interrogations of surviving combatants revealed that the Silk-Route Syndicate (a cartel known for smuggling illegal goods transporting enslaved people to the Underdark) paid for the attack through a person known as “The Xanathar” who appears to be the head of a shadowy criminal organization. Clan Battle-Fist appears to have been pressured by an entity known to them as “The X” into making the assassination attempt.
+    <br><br>&emsp;&emsp;Lady Miskryynzell has publicly praised the efforts of the WDPD forces involved, stating that she couldn’t ask for a better response to this incident.</p>
+    </div>
+  </body>
+  <script>
+	const date = new Date();
+	const harptosYear = date.getFullYear() - 450;
+	const isLeapYear = (date.getFullYear() % 4 === 0);
+	let monthNum = date.getMonth() + 1;
+	let dayNum = date.getDate();
+	let harptosMonth = "";
+	if (isLeapYear == false) {
+		if (monthNum == 4 || monthNum == 6 || monthNum == 7 || monthNum == 8 || monthNum == 10 || monthNum == 12) {
+			dayNum = dayNum - 1;
+			if (dayNum < 1) {
+				if (monthNum == 4 || monthNum == 6 || monthNum == 7) {
+					dayNum = 30;
+				} else if (monthNum == 9 || monthNum == 10 || monthNum == 12) {
+					dayNum = 31;
+				}
+				monthNum = monthNum - 1;
+			}
+		} else if (monthNum == 3 || monthNum == 5) {
+			dayNum = dayNum - 2;
+			if (dayNum < 1) {
+				if (monthNum == 3) {
+					dayNum = dayNum + 30;
+				} else {
+					dayNum = dayNum + 31;
+				}
+			monthNum = monthNum - 1;
+			}
+		}
+	}
+	if (monthNum == 1) {
+		harptosMonth = "Hammer";
+	} else if (monthNum == 2) {
+		harptosMonth = "Alturiak";
+	} else if (monthNum == 3) {
+		harptosMonth = "Ches";
+	} else if (monthNum == 4) {
+		harptosMonth = "Tarsakh";
+	} else if (monthNum == 5) {
+		harptosMonth = "Mirtul";
+	} else if (monthNum == 6) {
+		harptosMonth = "Kythorn";
+	} else if (monthNum == 7) {
+		harptosMonth = "Flamerule";
+	} else if (monthNum == 8) {
+		harptosMonth = "Eleasis";
+	} else if (monthNum == 9) {
+		harptosMonth = "Eleint";
+	} else if (monthNum == 10) {
+		harptosMonth = "Marpenoth";
+	} else if (monthNum == 11) {
+		harptosMonth = "Uktar";
+	} else if (monthNum == 12) {
+		harptosMonth = "Nightal";
+	}
+	document.getElementById("date").innerHTML = "Document Access Date: " + dayNum + " " + harptosMonth + ", " + harptosYear;
+  </script>
+</html>
