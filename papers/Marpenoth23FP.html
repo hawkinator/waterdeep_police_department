@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>New WDPD homepage</title>
+	<style>
+	body {
+		/* The image path goes here */
+		background-image: url('../NewsprintBackground.png'); 
+		/* Prevents the image from repeating like a tile grid */
+		background-repeat: no-repeat;     
+		/* Scales the image to cover the entire viewport without stretching */
+		background-size: cover;
+		/* Centers the image horizontally and vertically */
+		background-position: center top;
+		/* Keeps the background fixed in place when scrolling */
+		background-attachment: fixed;
+		/* Fallback background color if the image fails to load */
+		background-color: #E2D8B7;
+		/* Removes browser default margins */
+		margin: 0;
+		text-align: center;
+    }
+	div {
+		max-width: 900px;
+		margin: auto;
+	}
+	h1 {
+		color: black;
+		text-align: center;
+		font-size: xxx-large;
+		font-family: "Pirata One", Times, serif;
+	}
+	h2 {
+		color: black;
+	}
+	h3 {
+		color: black;
+	}
+	p {
+		color: black;
+		text-align: left;
+		font-size: large;
+	}
+	.textWrap {
+		background-color: #708090d0;
+		padding: 5px 16px;
+	}
+	.header {
+		font-family: "Stint Ultra Condensed", Times, serif;
+		font-size: x-large;
+		display: flex;
+		justify-content: space-between;
+	}
+	.doubleColumn {
+		column-count: 2;
+		column-gap: 40px;
+	}
+	.smallFont {
+		font-size: small;
+	}
+	.rightAlign {
+		text-align: right;
+	}
+	.button-link {
+		display: inline-block;
+		padding: 15px 20px;
+		background-color: #708090d0;
+		color: white;
+		text-decoration: none; /* Removes the underline */
+		border-radius: 5px;
+		text-align: center;
+	}
+
+	.button-link:hover {
+		background-color: #0056b3; /* Darkens on hover */
+	}
+	.times-herald {
+		display: inline-block;
+		padding: 15px 20px;
+		background-color: #E2D8B7d0;
+		color: white;
+		text-decoration: none; /* Removes the underline */
+		border-radius: 5px;
+		text-align: center;
+	}
+
+	.times-herald:hover {
+		background-color: #AF6F00; /* Darkens on hover */
+	}
+	</style>
+  </head>
+  <body>
+    <p>
+	<div class="header">
+		<span>The Best News In Waterdeep</span><span id="date"></span>
+	</div></p>
+	<div><hr></div>
+	<div>
+        <h1><span>Waterdeep Times-Herald</span></h1>
+		<hr style="height: 4px; background-color: black"><hr>
+	</div>
+	<p><div class="header">
+		<span>23 Marpenoth, 1576</span><span>Forecast: H 58° L 30° Sunny, windy.</span>
+	</div></p>
+	<div><hr><hr style="height: 4px; background-color: black"></div>
+	<div class="doubleColumn">
+		<h3>GRAVE ROBBERIES PLAGUE CITY CEMETERIES</h3>
+		<h3 style="font-style: italic">Watchful Authorities Suspect Possible Necromantic Activity</h3>
+		<p><span style="font-weight: bold">WATERDEEP, 23th of Marpenoth —</span> The Waterdeep Police Department (WDPD) has confirmed a disturbing series of corpse robberies at burial grounds and cemeteries throughout the City of Splendors, prompting fears that sinister forces may be at work beneath the city’s seemingly peaceful streets.
+		<br><br>&emsp;&emsp;According to reports received by the authorities, several graves have been disturbed and their occupants removed under cover of darkness. The identities of the perpetrator(s) remain unknown, and investigators have yet to establish whether the incidents are the work of an ordinary grave robber, members of a criminal organization, or a practitioner of the forbidden necromantic arts.
+		<br><br>&emsp;&emsp;A WDPD spokesperson stated that investigators are treating the matter with the utmost seriousness. “The unauthorized removal of the deceased is a grave offense against both the law and the dignity of the dead. Given the circumstances, we cannot discount the possibility of necromancer involvement. Citizens should remain vigilant but must not take matters into their own hands.”
+		<br><br>&emsp;&emsp;The Department has urged cemetery caretakers, undertakers, morticians, gravediggers, healers, adventurers, and members of the public to report any suspicious individuals, unusual nocturnal activities, or attempts to purchase corpses or funerary remains. Anyone possessing information that might assist the investigation is requested to contact the WDPD without delay.
+		<br><br>&emsp;&emsp;Citizens are reminded that suspected necromancers should be reported to the authorities rather than confronted directly. Whether these crimes represent simple desecration or the beginnings of a more sinister plot, the Watch and the WDPD assure the public that every effort is being made to protect Waterdeep’s living—and its dead.</p>
+		<h3>SORORITY OF THE MOX CRACKS DOWN ON UNLICENSED BORDELLO</h3>
+		<p><span style="font-weight: bold">WATERDEEP, 22nd of Marpenoth —</span> Enforcers from the Sorority of the Mox were seen yesterday entering what Mox officials report to be an unlicensed bordello in the city’s dock ward.
+		<br><br>&emsp;&emsp;Nearby citizens observed enforcers from Waterdeep’s most controversial council seated guild entering the building, which was disguised as an ordinary apartment building, carrying the signature phallic batons of the Mox enforcers, known as the Dildo(s) of Consequences.
+		<br><br>&emsp;&emsp;A spokesperson for the Mox said that the operation followed a month of investigation into the site of the unlicensed brothel. “Our first priority is the safety of our members and operations like this one are unsafe, both to workers and patrons. We ensure that for those who run such operations, the Dildo of Consequences will arrive, never lubed.” The spokesperson further stated that the pimp running the establishment, having been interrogated by the enforcers, will be subsequently turned over to the WDPD for prosecution.</p>
+    </div>
+	<br><hr><a href="../timesHerald.html" class="button-link">Go Back</a>
+  </body>
+  <script>
+	const date = new Date();
+	const harptosYear = date.getFullYear() - 450;
+	const isLeapYear = (date.getFullYear() % 4 === 0);
+	let monthNum = date.getMonth() + 1;
+	let dayNum = date.getDate();
+	let harptosMonth = "";
+	if (isLeapYear == false) {
+		if (monthNum == 4 || monthNum == 6 || monthNum == 7 || monthNum == 8 || monthNum == 10 || monthNum == 12) {
+			dayNum = dayNum - 1;
+			if (dayNum < 1) {
+				if (monthNum == 4 || monthNum == 6 || monthNum == 7) {
+					dayNum = 30;
+				} else if (monthNum == 9 || monthNum == 10 || monthNum == 12) {
+					dayNum = 31;
+				}
+				monthNum = monthNum - 1;
+			}
+		} else if (monthNum == 3 || monthNum == 5) {
+			dayNum = dayNum - 2;
+			if (dayNum < 1) {
+				if (monthNum == 3) {
+					dayNum = dayNum + 30;
+				} else {
+					dayNum = dayNum + 31;
+				}
+			monthNum = monthNum - 1;
+			}
+		}
+	}
+	if (monthNum == 1) {
+		harptosMonth = "Hammer";
+	} else if (monthNum == 2) {
+		harptosMonth = "Alturiak";
+	} else if (monthNum == 3) {
+		harptosMonth = "Ches";
+	} else if (monthNum == 4) {
+		harptosMonth = "Tarsakh";
+	} else if (monthNum == 5) {
+		harptosMonth = "Mirtul";
+	} else if (monthNum == 6) {
+		harptosMonth = "Kythorn";
+	} else if (monthNum == 7) {
+		harptosMonth = "Flamerule";
+	} else if (monthNum == 8) {
+		harptosMonth = "Eleasis";
+	} else if (monthNum == 9) {
+		harptosMonth = "Eleint";
+	} else if (monthNum == 10) {
+		harptosMonth = "Marpenoth";
+	} else if (monthNum == 11) {
+		harptosMonth = "Uktar";
+	} else if (monthNum == 12) {
+		harptosMonth = "Nightal";
+	}
+	document.getElementById("date").innerHTML = "Document Access Date: " + dayNum + " " + harptosMonth + ", " + harptosYear;
+  </script>
+</html>
